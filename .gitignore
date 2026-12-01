@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+config/*.json
+!config/config.example.json
+data/
+[Ii]mages/
+.DS_Store
+*.log
+*.sqlite*
+*.db*
+*.zip
+*.tar
+*.tar.gz

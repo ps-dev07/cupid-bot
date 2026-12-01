@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "moderatorRoleIds": [],
+  "allowChannelIds": [],
+  "errorChannelId": "",
+  "modLogChannelId": "",
+  "rateLimit": {
+    "max": 5,
+    "windowMs": 600000
+  },
+  "redactLogs": true,
+  "dmRecipient": true
+}

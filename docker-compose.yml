@@ -1,0 +1,11 @@
+services:
+  cupidbot:
+    build: .
+    env_file: .env
+    volumes:
+      - ./config:/app/config
+      - ./Images:/app/Images:ro
+      - cupidbot-data:/app/data
+
+volumes:
+  cupidbot-data:
